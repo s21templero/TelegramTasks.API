@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Элементы решения/">
+    <File Path="Coverage.runsettings" />
+    <File Path="docs/README.md" />
+    <File Path="docs/README_RUS.md" />
+  </Folder>
+  <Project Path="src/TelegramTasks.Presentation/TelegramTasks.API.Presentation.csproj" />
+  <Project Path="test/TelegramTasks.API.PresentationTest/TelegramTasks.API.PresentationTest.csproj" Id="87f0c412-3299-4fd4-9b17-69c39e7ef1e1" />
+</Solution>

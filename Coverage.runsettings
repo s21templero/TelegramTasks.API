@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+	<DataCollectionRunSettings>
+		<DataCollectors>
+			<!--<DataCollector friendlyName="Code Coverage">
+				<Configuration>
+					<Exclude>
+						<ModuleAssembly>Microsoft.AspNetCore.OpenApi.Generated</ModuleAssembly>
+						<ModuleAssembly>System.Runtime.CompilerServices</ModuleAssembly>
+					</Exclude>
+				</Configuration>
+			</DataCollector>-->
+		</DataCollectors>
+	</DataCollectionRunSettings>
+</RunSettings>
